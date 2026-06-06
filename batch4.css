@@ -1,0 +1,56 @@
+batch4.css
+body{
+    background-color: lightblue;
+}
+img{
+    width: 500px;
+    height: 500px;
+    border-radius: 100px;
+}
+video{
+    width: 500px;
+    height: 500px;
+    border-radius: 100px;
+}
+ol{
+    list-style-type: upper-roman;
+}ul{
+    list-style-type: square;
+}
+button{
+    background-color: lightgreen;}
+
+button:hover{
+    background-color: yellow;
+}
+h1{
+    padding: 50px;
+    border: 2px solid rgb(255, 255, 255);
+    margin: 50px;
+    background-color: rgb(255, 115, 0);
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;op
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+
+}h2{
+    color: red;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;}
+<div class="grid">
+    <div id="one">1</div>
+    <div id="two">2</div> 
+    <div id="three">3</div>
+    <div id="four">4</div>
+    <div id="five">5</div>
+    <div id="six">6</div>
+grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+}
+
