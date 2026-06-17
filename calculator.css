@@ -1,0 +1,52 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.calculator {
+  background: #1e293b;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+#display {
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+button {
+  background: #334155;
+  color: #ffffff;
+  border: 1px solid #475569;
+}
+
+button:hover {
+  background: #475569;
+}
+
+.operator {
+  background: #f59e0b;
+  color: white;
+}
+
+.operator:hover {
+  background: #d97706;
+}
+
+.equal {
+  background: #10b981;
+  color: white;
+}
+
+.equal:hover {
+  background: #059669;
+}
+
+.clear {
+  background: #ef4444;
+  color: white;
+}
+
+.clear:hover {
+  background: #dc2626;
+}
