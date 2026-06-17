@@ -27,7 +27,7 @@ const access = document.getElementById("ptag")
 access.innerHTML = "Paragraph"
 
 const input= document.getElementById("input")
-const output= document.getElementById("inputField")
+const output= document.getElementById("inputfield")
 
 
 input.addEventListener("input",()=>{
